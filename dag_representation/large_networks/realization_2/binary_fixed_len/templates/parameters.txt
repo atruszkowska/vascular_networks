@@ -1,0 +1,22 @@
+// Number of levels
+2
+// Shortest pipe
+0.1
+// Longest pipe
+0.1
+// Reactor min radius
+4e-4
+// Reactor max radius
+5e-4
+// Reactor length
+0.05
+// Dynamic viscosity of the fluid
+1e-3
+// Inlet pressure
+111325
+// Outlet pressure
+101325
+// Inlet vtx ID
+0
+// Number of vertices
+46

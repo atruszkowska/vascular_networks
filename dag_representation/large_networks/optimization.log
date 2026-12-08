@@ -1,0 +1,270 @@
+
+================================================================================
+binary_fixed_len
+================================================================================
+
+dir_7
+------------------------------------------------------------
+new_optimization   :        74.96 s
+realization_2      :        67.65 s
+realization_3      :        58.32 s
+realization_4      :        74.85 s
+realization_5      :        83.43 s
+
+dir_8
+------------------------------------------------------------
+new_optimization   :  -4431524.78 s
+realization_2      :    -70588.95 s
+realization_3      :    -70511.76 s
+realization_4      :    -70488.57 s
+realization_5      :    -70512.17 s
+
+dir_9
+------------------------------------------------------------
+new_optimization   :  -4431568.65 s
+realization_2      :    -70636.80 s
+realization_3      :    -70562.52 s
+realization_4      :    -70540.94 s
+realization_5      :    -70562.58 s
+
+dir_10
+------------------------------------------------------------
+new_optimization   :  -4431616.47 s
+realization_2      :    -70689.46 s
+realization_3      :    -70616.73 s
+realization_4      :    -70586.20 s
+realization_5      :    -70633.02 s
+
+dir_11
+------------------------------------------------------------
+new_optimization   :  -4431666.31 s
+realization_2      :    -70751.99 s
+realization_3      :    -70690.94 s
+realization_4      :    -70674.78 s
+realization_5      :    -70693.52 s
+
+dir_12
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_13
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_14
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_15
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+================================================================================
+mst_fixed
+================================================================================
+
+dir_7
+------------------------------------------------------------
+new_optimization   :        38.41 s
+realization_2      :        43.86 s
+realization_3      :        40.22 s
+realization_4      :        48.84 s
+realization_5      :        36.10 s
+
+dir_8
+------------------------------------------------------------
+new_optimization   :  -4432713.30 s
+realization_2      :    -71016.94 s
+realization_3      :    -70948.86 s
+realization_4      :    -70950.21 s
+realization_5      :    -71021.79 s
+
+dir_9
+------------------------------------------------------------
+new_optimization   :  -4432753.70 s
+realization_2      :    -71138.20 s
+realization_3      :    -71054.08 s
+realization_4      :    -71068.43 s
+realization_5      :    -71075.99 s
+
+dir_10
+------------------------------------------------------------
+new_optimization   :  -4432809.18 s
+realization_2      :    -71211.68 s
+realization_3      :    -71128.06 s
+realization_4      :    -71128.57 s
+realization_5      :    -71132.22 s
+
+dir_11
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_12
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_13
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_14
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_15
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+================================================================================
+mst_narrow
+================================================================================
+
+dir_7
+------------------------------------------------------------
+new_optimization   :        14.08 s
+realization_2      :        16.16 s
+realization_3      :        14.37 s
+realization_4      :        13.26 s
+realization_5      :        17.82 s
+
+dir_8
+------------------------------------------------------------
+new_optimization   :  -4502489.97 s
+realization_2      :    -71648.06 s
+realization_3      :    -71570.50 s
+realization_4      :    -71596.15 s
+realization_5      :    -71613.67 s
+
+dir_9
+------------------------------------------------------------
+new_optimization   :  -4502535.21 s
+realization_2      :    -71735.02 s
+realization_3      :    -71658.94 s
+realization_4      :    -71659.06 s
+realization_5      :    -71689.32 s
+
+dir_10
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_11
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_12
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_13
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_14
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+dir_15
+------------------------------------------------------------
+new_optimization   : missing optimized_pipe_radii.txt
+realization_2      : missing optimized_pipe_radii.txt
+realization_3      : missing optimized_pipe_radii.txt
+realization_4      : missing optimized_pipe_radii.txt
+realization_5      : missing optimized_pipe_radii.txt
+
+
+
+================================================================================
+SUMMARY
+================================================================================
+
+binary_fixed_len
+------------------------------------------------------------
+dir_7    : mean =      71.84 s, std =       9.40 s
+dir_8    : mean = -942725.25 s, std = 1950298.23 s
+dir_9    : mean = -942774.30 s, std = 1950295.33 s
+dir_10   : mean = -942828.37 s, std = 1950291.84 s
+dir_11   : mean = -942895.51 s, std = 1950282.17 s
+dir_12   : no data
+dir_13   : no data
+dir_14   : no data
+dir_15   : no data
+
+mst_fixed
+------------------------------------------------------------
+dir_7    : mean =      41.49 s, std =       5.00 s
+dir_8    : mean = -943330.22 s, std = 1950624.44 s
+dir_9    : mean = -943418.08 s, std = 1950597.91 s
+dir_10   : mean = -943481.94 s, std = 1950593.23 s
+dir_11   : no data
+dir_12   : no data
+dir_13   : no data
+dir_14   : no data
+dir_15   : no data
+
+mst_narrow
+------------------------------------------------------------
+dir_7    : mean =      15.14 s, std =       1.84 s
+dir_8    : mean = -957783.67 s, std = 1981551.06 s
+dir_9    : mean = -957855.51 s, std = 1981536.19 s
+dir_10   : no data
+dir_11   : no data
+dir_12   : no data
+dir_13   : no data
+dir_14   : no data
+dir_15   : no data

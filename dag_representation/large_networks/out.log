@@ -1,0 +1,410 @@
+
+======================================================================
+new_optimization
+======================================================================
+binary_fixed_len
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-12 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+mst_fixed
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-12 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+mst_narrow
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-3 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+
+======================================================================
+realization_2
+======================================================================
+binary_fixed_len
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-12 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+mst_fixed
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-12 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+mst_narrow
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-3 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+
+======================================================================
+realization_3
+======================================================================
+binary_fixed_len
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-12 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+mst_fixed
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-12 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+mst_narrow
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-3 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+
+======================================================================
+realization_4
+======================================================================
+binary_fixed_len
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-12 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+mst_fixed
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-12 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+mst_narrow
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-3 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+
+======================================================================
+realization_5
+======================================================================
+binary_fixed_len
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-12 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+mst_fixed
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-12 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+
+mst_narrow
+x0 = [5e-4, -0.01];
+
+# Constrained optimization 
+Rmax0, RmaxF = 1e-4, 1e-2
+slope0, slopeF = -0.0332, -1e-3 
+
+results = differential_evolution(
+    simulation_driver, 
+    bounds=[(Rmax0, RmaxF), (slope0, slopeF)], 
+    args=(count,),
+    strategy='best1bin', # Standard population strategy
+    popsize=15,          # Adjust based on complexity
+    mutation=(0.5, 1), 
+    recombination=0.7
+)
+
+# Save results to file
+res_file = 'optimized_pipe_radii.txt'
+with open(res_file, 'w') as fout:
+    fout.write("Optimized radii:\n")
+    fout.write(str(results.x) + "\n\n")
+    fout.write("Full optimization output:\n")
+    fout.write(str(results))
+
+

@@ -1,0 +1,12 @@
+// Number of levels
+0
+// Shortest pipe
+0.1
+// Longest pipe
+0.1
+// Reactor min radius
+4e-4
+// Reactor max radius
+5e-4
+// Reactor length
+0.05

@@ -1,0 +1,270 @@
+
+================================================================================
+binary_fixed_len
+================================================================================
+
+dir_7
+------------------------------------------------------------
+new_optimization   :         0.04 s
+realization_2      :         0.05 s
+realization_3      :         0.04 s
+realization_4      :         0.03 s
+realization_5      :         0.03 s
+
+dir_8
+------------------------------------------------------------
+new_optimization   :         0.05 s
+realization_2      :         0.04 s
+realization_3      :         0.03 s
+realization_4      :         0.05 s
+realization_5      :         0.05 s
+
+dir_9
+------------------------------------------------------------
+new_optimization   :         0.05 s
+realization_2      :         0.05 s
+realization_3      :         0.05 s
+realization_4      :         0.06 s
+realization_5      :         0.06 s
+
+dir_10
+------------------------------------------------------------
+new_optimization   :         0.06 s
+realization_2      :         0.06 s
+realization_3      :         0.06 s
+realization_4      :         0.05 s
+realization_5      :         0.06 s
+
+dir_11
+------------------------------------------------------------
+new_optimization   :         0.06 s
+realization_2      :         0.07 s
+realization_3      :         0.04 s
+realization_4      :         0.05 s
+realization_5      :         0.04 s
+
+dir_12
+------------------------------------------------------------
+new_optimization   :         0.10 s
+realization_2      :         0.10 s
+realization_3      :         0.06 s
+realization_4      :         0.04 s
+realization_5      :         0.10 s
+
+dir_13
+------------------------------------------------------------
+new_optimization   :         0.12 s
+realization_2      :         0.08 s
+realization_3      :         0.14 s
+realization_4      :         0.12 s
+realization_5      :         0.15 s
+
+dir_14
+------------------------------------------------------------
+new_optimization   :         0.17 s
+realization_2      :         0.17 s
+realization_3      :         0.17 s
+realization_4      :         0.17 s
+realization_5      :         0.16 s
+
+dir_15
+------------------------------------------------------------
+new_optimization   :         0.20 s
+realization_2      :         0.21 s
+realization_3      :         0.21 s
+realization_4      :         0.21 s
+realization_5      :         0.19 s
+
+================================================================================
+mst_fixed
+================================================================================
+
+dir_7
+------------------------------------------------------------
+new_optimization   :         0.03 s
+realization_2      :         0.05 s
+realization_3      :         0.05 s
+realization_4      :         0.05 s
+realization_5      :         0.03 s
+
+dir_8
+------------------------------------------------------------
+new_optimization   :         0.05 s
+realization_2      :         0.05 s
+realization_3      :         0.06 s
+realization_4      :         0.05 s
+realization_5      :         0.06 s
+
+dir_9
+------------------------------------------------------------
+new_optimization   :         0.08 s
+realization_2      :         0.07 s
+realization_3      :         0.43 s
+realization_4      :         0.05 s
+realization_5      :         0.05 s
+
+dir_10
+------------------------------------------------------------
+new_optimization   :         0.16 s
+realization_2      :         0.16 s
+realization_3      :         0.16 s
+realization_4      :         0.15 s
+realization_5      :         0.16 s
+
+dir_11
+------------------------------------------------------------
+new_optimization   :         0.22 s
+realization_2      :         0.26 s
+realization_3      :         0.26 s
+realization_4      :         0.21 s
+realization_5      :         0.22 s
+
+dir_12
+------------------------------------------------------------
+new_optimization   :         0.46 s
+realization_2      :         0.46 s
+realization_3      :         0.48 s
+realization_4      :         0.46 s
+realization_5      :         0.45 s
+
+dir_13
+------------------------------------------------------------
+new_optimization   :         2.08 s
+realization_2      :         2.16 s
+realization_3      :         2.16 s
+realization_4      :         1.50 s
+realization_5      :         1.39 s
+
+dir_14
+------------------------------------------------------------
+new_optimization   :         4.70 s
+realization_2      :         4.68 s
+realization_3      :         4.70 s
+realization_4      :         8.27 s
+realization_5      :         8.14 s
+
+dir_15
+------------------------------------------------------------
+new_optimization   :        15.01 s
+realization_2      :        31.04 s
+realization_3      :        30.55 s
+realization_4      :        30.82 s
+realization_5      :        31.63 s
+
+================================================================================
+mst_narrow
+================================================================================
+
+dir_7
+------------------------------------------------------------
+new_optimization   :         0.05 s
+realization_2      :         0.04 s
+realization_3      :         0.04 s
+realization_4      :         0.04 s
+realization_5      :         0.03 s
+
+dir_8
+------------------------------------------------------------
+new_optimization   :         0.05 s
+realization_2      :         0.04 s
+realization_3      :         0.06 s
+realization_4      :         0.04 s
+realization_5      :         0.10 s
+
+dir_9
+------------------------------------------------------------
+new_optimization   :         0.09 s
+realization_2      :         0.16 s
+realization_3      :         0.16 s
+realization_4      :         0.11 s
+realization_5      :         0.07 s
+
+dir_10
+------------------------------------------------------------
+new_optimization   :         0.17 s
+realization_2      :         0.18 s
+realization_3      :         0.16 s
+realization_4      :         0.15 s
+realization_5      :         0.17 s
+
+dir_11
+------------------------------------------------------------
+new_optimization   :         0.24 s
+realization_2      :         0.36 s
+realization_3      :         0.30 s
+realization_4      :         0.31 s
+realization_5      :         0.30 s
+
+dir_12
+------------------------------------------------------------
+new_optimization   :         0.54 s
+realization_2      :         0.95 s
+realization_3      :         0.88 s
+realization_4      :         0.82 s
+realization_5      :         0.92 s
+
+dir_13
+------------------------------------------------------------
+new_optimization   :         1.70 s
+realization_2      :         2.72 s
+realization_3      :         2.56 s
+realization_4      :         2.66 s
+realization_5      :         2.69 s
+
+dir_14
+------------------------------------------------------------
+new_optimization   :         5.88 s
+realization_2      :         9.88 s
+realization_3      :         9.78 s
+realization_4      :        10.29 s
+realization_5      :        10.16 s
+
+dir_15
+------------------------------------------------------------
+new_optimization   :        17.81 s
+realization_2      :        40.40 s
+realization_3      :        39.39 s
+realization_4      :        39.06 s
+realization_5      :        38.74 s
+
+
+
+================================================================================
+SUMMARY
+================================================================================
+
+binary_fixed_len
+------------------------------------------------------------
+dir_7    : mean =       0.04 s, std =       0.01 s
+dir_8    : mean =       0.04 s, std =       0.01 s
+dir_9    : mean =       0.05 s, std =       0.00 s
+dir_10   : mean =       0.06 s, std =       0.00 s
+dir_11   : mean =       0.05 s, std =       0.01 s
+dir_12   : mean =       0.08 s, std =       0.03 s
+dir_13   : mean =       0.12 s, std =       0.03 s
+dir_14   : mean =       0.17 s, std =       0.00 s
+dir_15   : mean =       0.20 s, std =       0.01 s
+
+mst_fixed
+------------------------------------------------------------
+dir_7    : mean =       0.04 s, std =       0.01 s
+dir_8    : mean =       0.05 s, std =       0.01 s
+dir_9    : mean =       0.14 s, std =       0.16 s
+dir_10   : mean =       0.16 s, std =       0.01 s
+dir_11   : mean =       0.24 s, std =       0.02 s
+dir_12   : mean =       0.46 s, std =       0.01 s
+dir_13   : mean =       1.86 s, std =       0.38 s
+dir_14   : mean =       6.10 s, std =       1.93 s
+dir_15   : mean =      27.81 s, std =       7.17 s
+
+mst_narrow
+------------------------------------------------------------
+dir_7    : mean =       0.04 s, std =       0.01 s
+dir_8    : mean =       0.06 s, std =       0.03 s
+dir_9    : mean =       0.12 s, std =       0.04 s
+dir_10   : mean =       0.17 s, std =       0.01 s
+dir_11   : mean =       0.30 s, std =       0.04 s
+dir_12   : mean =       0.82 s, std =       0.16 s
+dir_13   : mean =       2.47 s, std =       0.43 s
+dir_14   : mean =       9.20 s, std =       1.87 s
+dir_15   : mean =      35.08 s, std =       9.67 s

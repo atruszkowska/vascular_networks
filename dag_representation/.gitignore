@@ -1,0 +1,10 @@
+executables/*
+dir_*
+*.csv
+*.swp
+*.asv
+*.mat
+*.zip
+*.svg
+*.pyc
+*.png
